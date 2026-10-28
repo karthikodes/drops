@@ -13,5 +13,8 @@ Free, no-hype drops from [@karthikodes](https://instagram.com/karthikodes) reels
 | [skills](./skills) | **SKILLS** | 25 Claude skills worth installing: links, what each is for, and how to install and use it |
 | [site-prompt](./site-prompt) | **PROMPT** | The prompt behind karthikodes.com: build a site from one reference with Claude interviewing you first, and host it for $0 a month |
 | [coding](./coding) | **CODING** | 4 Claude Code plugins to install before you vibe-code: Supabase, Superpowers, frontend-design and Codex, with the install commands |
+| [search](./search) | **SEARCH** | The jobs that never reach LinkedIn: 3 Google searches for company hiring pages + the 8 AM Claude prompt |
+| [roadmap](./roadmap) | **ROADMAP** | Turn one job post into 8 weeks of public projects: the prompt + how to use it |
+| [auto](./auto) | **AUTO** | A free job-application autopilot with Playwright + Claude Code that stops before Submit |
 
 Everything here is verifiable — sources linked inside each drop. No magic prompts, no 10x. — *AI Without The Hype*
