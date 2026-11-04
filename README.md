@@ -16,5 +16,6 @@ Free, no-hype drops from [@karthikodes](https://instagram.com/karthikodes) reels
 | [search](./search) | **SEARCH** | The jobs that never reach LinkedIn: 3 Google searches for company hiring pages + the 8 AM Claude prompt |
 | [roadmap](./roadmap) | **ROADMAP** | Turn one job post into 8 weeks of public projects: the prompt + how to use it |
 | [auto](./auto) | **AUTO** | A free job-application autopilot with Playwright + Claude Code that stops before Submit |
+| [motion](./motion) | **MOTION** | Make Claude animate like a studio: the motion-rules skill (12 rules, with code examples) behind the bullet reel |
 
 Everything here is verifiable — sources linked inside each drop. No magic prompts, no 10x. — *AI Without The Hype*
