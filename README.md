@@ -17,5 +17,6 @@ Free, no-hype drops from [@karthikodes](https://instagram.com/karthikodes) reels
 | [roadmap](./roadmap) | **ROADMAP** | Turn one job post into 8 weeks of public projects: the prompt + how to use it |
 | [auto](./auto) | **AUTO** | A free job-application autopilot with Playwright + Claude Code that stops before Submit |
 | [motion](./motion) | **MOTION** | Make Claude animate like a studio: the motion-rules skill (12 rules, with code examples) behind the bullet reel |
+| [gmail-mcp](./gmail-mcp) | **GMAIL** | Move your Gmail agent onto Google's MCP server before the 1 Feb 2027 cutoff: 6 steps, each checked against Google's own pages |
 
 Everything here is verifiable — sources linked inside each drop. No magic prompts, no 10x. — *AI Without The Hype*
